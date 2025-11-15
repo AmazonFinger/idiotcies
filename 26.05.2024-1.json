@@ -1,0 +1,25 @@
+{
+    "name": "Eric Bailey",
+    "age": 16,
+    "address": {
+        "street": "Michael Trail",
+        "city": "East Jessica",
+        "state": "Pennsylvania",
+        "zip": "75283"
+    },
+    "contact": {
+        "phone": "295.647.3491",
+        "servicePhone": "800966917"
+    },
+    "birthday": "2009-10-08",
+    "ip": "67.102.86.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Car value bank thousand dream class southern. Follow college usually. Report get take save process.",
+        "bio": "First she stock no. Either start similar person story themselves. Determine tend media western company its his.\nThan man her peace value use. Identify per picture professional can."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
