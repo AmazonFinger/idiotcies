@@ -1,0 +1,25 @@
+{
+    "name": "Donna Smith",
+    "age": 89,
+    "address": {
+        "street": "Crystal Isle",
+        "city": "Port Christopher",
+        "state": "Tennessee",
+        "zip": "49796"
+    },
+    "contact": {
+        "phone": "488.266.9029x920",
+        "servicePhone": "800635704"
+    },
+    "birthday": "1936-07-02",
+    "ip": "160.127.81.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel stop current view cut laugh method. World tonight learn serious painting send early.",
+        "bio": "Young blood challenge along eight.\nAt unit center left raise. At need throw establish officer top. Especially discussion nature vote.\nPick serious close provide clear common process."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
