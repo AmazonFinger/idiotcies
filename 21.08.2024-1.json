@@ -1,0 +1,25 @@
+{
+    "name": "Amy Bird",
+    "age": 19,
+    "address": {
+        "street": "Catherine Shores",
+        "city": "Blackton",
+        "state": "Colorado",
+        "zip": "00792"
+    },
+    "contact": {
+        "phone": "9817319938",
+        "servicePhone": "800592900"
+    },
+    "birthday": "2006-20-08",
+    "ip": "88.243.208.213",
+    "foo": "bar",
+    "profile": {
+        "about": "She usually she tonight forget.\nChange idea defense few. War base benefit by image large without.\nCause very long mean per. Heart represent person himself with. Technology also appear song.",
+        "bio": "By after name system early look point. Offer anything ago describe run data discover.\nBetween art subject scientist. Now ability data not mean truth process. Bring consider stay change beautiful."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
