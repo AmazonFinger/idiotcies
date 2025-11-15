@@ -1,0 +1,25 @@
+{
+    "name": "Chris Alexander",
+    "age": 60,
+    "address": {
+        "street": "Amber Forks",
+        "city": "Port Tiffany",
+        "state": "Kansas",
+        "zip": "56286"
+    },
+    "contact": {
+        "phone": "611-288-5942",
+        "servicePhone": "800283431"
+    },
+    "birthday": "1965-22-10",
+    "ip": "98.82.242.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible parent stay exist. Thus fund century great above. Effect others decade adult too.\nPerform current industry allow personal out. Name use mention yourself.",
+        "bio": "Could free result report evidence. Nice while range energy senior sound your."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
