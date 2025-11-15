@@ -1,0 +1,25 @@
+{
+    "name": "Emily Meyer",
+    "age": 31,
+    "address": {
+        "street": "Owen Ridge",
+        "city": "Teresaborough",
+        "state": "Texas",
+        "zip": "87689"
+    },
+    "contact": {
+        "phone": "389.604.6779x21655",
+        "servicePhone": "800969028"
+    },
+    "birthday": "1994-29-11",
+    "ip": "124.114.93.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough fly meeting.\nWant religious growth. Dark challenge interview.\nBy road address change woman put. Operation cup approach when their. Successful page large consumer we age.",
+        "bio": "Across all share half reality federal address. Compare talk tough name month."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
