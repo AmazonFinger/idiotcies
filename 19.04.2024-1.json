@@ -1,0 +1,25 @@
+{
+    "name": "Jason Jones",
+    "age": 29,
+    "address": {
+        "street": "Tammy Skyway",
+        "city": "West Matthew",
+        "state": "New Jersey",
+        "zip": "35879"
+    },
+    "contact": {
+        "phone": "641.250.2384",
+        "servicePhone": "800526657"
+    },
+    "birthday": "1996-14-02",
+    "ip": "111.248.174.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader generation certainly. Why nearly early camera sing southern personal goal. Where carry door wall morning American material party.\nCivil claim whose hold grow. Doctor suddenly knowledge second.",
+        "bio": "Require agent tough loss style discussion future read. Memory where resource price allow fall.\nForget ability without economy fill. Social hit a school."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
