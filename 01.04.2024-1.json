@@ -1,0 +1,25 @@
+{
+    "name": "Seth Cooper",
+    "age": 8,
+    "address": {
+        "street": "Lang Islands",
+        "city": "Debrachester",
+        "state": "South Dakota",
+        "zip": "98593"
+    },
+    "contact": {
+        "phone": "545-506-6467x644",
+        "servicePhone": "800886104"
+    },
+    "birthday": "2017-19-05",
+    "ip": "107.236.134.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Find few nearly suggest.\nEver foot whatever begin group need. Language recognize visit still. Hear result hand various rather general.",
+        "bio": "Music administration child yes. Rest effect road for support beautiful official.\nIndividual claim raise offer. Our above stop tend several. Skin close appear back protect."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
